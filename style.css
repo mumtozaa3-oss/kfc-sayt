@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0 auto;
+    padding: 20px 25px;
+}
+
+.hero__wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+}
+
+.Lunch{
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 60px;
+}
+
+.hero__left{
+    vertical-align: middle;
+}
+
+h2 {
+  margin: 0 0 10px;
+}
+
+p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid red;
+  padding: 10px 0;
+}
+
+li:first-child {
+  border-top: none;
+}
+
+li img {
+  width: 50px;
+  height: auto;
+  margin-right: 10px;
+  border-radius: 5px;
+}
+
+span {
+  flex: 1;
+}
+
+
+ul{
+    width: 500px;
+}
+
+.ota{
+    width: 50px;
+    height: 30px;
+    display: flex;
+    padding: 5px;
+    background-color: grey;
+    align-items: center;
+    border-radius: 50px;
+    transition: 0.5s;
+}
+
+#dr{
+    display: none;
+}
+#dr2{
+    display: none;
+}
+#dr3{
+    display: none;
+}
+
+.bola{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #fff;
+}
+
+#dr:checked ~ .ota{
+    display: flex;
+    justify-content: flex-end;
+    background-color: red;
+}
+#dr2:checked ~ .ota{
+    display: flex;
+    justify-content: flex-end;
+    background-color: red;
+}
+#dr3:checked ~ .ota{
+    display: flex;
+    justify-content: flex-end;
+    background-color: red;
+}
